@@ -10,7 +10,7 @@
 $ mkdir -p ~/ros2_ws/src
 ```
 
-以下の手順で、パッケージをsrc内部にクローンし、colcon buildを実行してください。
+以下の手順で、パッケージを`src`内部にクローンし、colcon buildを実行してください。
 
 ```bash
 $ cd ~/ros2_ws/src
