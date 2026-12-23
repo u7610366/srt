@@ -20,7 +20,7 @@ setup(
     zip_safe=True,
     maintainer='Kazuki Nakatomi',
     maintainer_email='u7610366@gmail.com',
-    description='Package for srt',
+    description='ROS 2 package for playing shiritori via topics',
     license='BSD-3-Clause',
     extras_require={
         'test': [
