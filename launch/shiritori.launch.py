@@ -5,3 +5,17 @@ import launch
 import launch_ros.actions
 
 def generate_launch_description():
+    player_a = launch_ros.actions.Node(
+        package='srt',
+        executable='player',
+        name='player_a',
+        output='screen',
+        parameters=[
+            {
+                'player_name': 'player_a',
+                'auto_start': True,
+                'reply_delay_sec': 0.3,
+                'max_turns': 10,
+            }
+        ],
+    )
