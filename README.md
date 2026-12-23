@@ -24,7 +24,7 @@ $ source install/setup.bash
 
 ## 使用方法
 
-### 2ノードでの自動対戦
+### 2ノードでの対戦
 
 ```bash
 $ ros2 launch srt shiritori.launch.py
@@ -34,7 +34,7 @@ $ ros2 launch srt shiritori.launch.py
 
 ### 1ノードでの応答確認
 
-1つ目の端末で `player` を起動します（引数なしで起動できます）。
+1つ目の端末で `player` を起動します（引数なし）。
 
 ```bash
 $ ros2 run srt player
