@@ -52,6 +52,35 @@ $ ros2 topic pub --once /shiritori/word std_msgs/msg/String "{data: 'ルビー'}
 $ ros2 topic pub --once /shiritori/word std_msgs/msg/String "{data: '__reset__'}"
 ```
 
+## ノード仕様
+
+### ノード: `player`
+
+* Publish:
+  * `/shiritori/word` (`std_msgs/msg/String`): 発言する単語（`sender:カタカナ読み:表記` 形式）
+  * `/shiritori/status` (`std_msgs/msg/String`): 開始・勝敗・無効入力・リセットの状態通知
+* Subscribe:
+  * `/shiritori/word` (`std_msgs/msg/String`): `sender:カタカナ読み:表記`、`sender:単語`、または単語のみ（例: `りんご`、`ルビー`）を受け付けます。
+* Parameters:
+  * `player_name` (default: `player_1`): ノードの識別名
+  * `dict_path` (default: `""`): 辞書 CSV のパス（空文字の場合はパッケージ同梱の `script.csv` を使用）
+  * `auto_start` (default: `false`): `true` のとき起動後に最初の1語を送信
+  * `reply_delay_sec` (default: `0.5`): 受信から返答までの待機秒数
+  * `max_turns` (default: `0`): 自分の最大発言回数（`0` で無制限）
+  * `seed` (default: `-1`): 乱数シード（`-1` でランダム）
+
+## 例外処理のルール
+
+* 長音記号（`ー`、`－`、`―`、`‐`、`-`、`〜`、`～`）: 末尾から読み飛ばして直前のかなを基準にします（例: `ルビー` → `ビ`、`ラーメン` → `ン`）。
+* 小文字かな（`ァィゥェォッャュョヮ` / `ぁぃぅぇぉっゃゅょゎ`）: 大文字に変換します（例: `オモチャ` → `ヤ`、`カッパ` → `パ`）。
+* `ヵ` / `ヶ`: `カ` / `ケ` に修正します。
+* `ヲ`: 発音基準として `オ` に修正します。
+* `ヴ`: そのままカタカナとして扱います。
+* ひらがな入力: 内部でカタカナに変換し、左列のカタカナと基準を合わせます。
+* 空文字・記号のみ・長音のみ・数字のみ: 終了はせず警告ログと `/shiritori/status`（`invalid:...`）を出して無視します。
+* 重複単語・末尾の `ン`・自分の発言の自己受信: それぞれ勝敗判定や無視を行います。
+
+
 ## 必要なソフトウェア
 - Python
   - テスト済みバージョン: 3.12
