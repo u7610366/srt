@@ -29,7 +29,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            'talker = srt.talker:main',      #talker.pyのmain関数をtalkerという名前で
+            'talker = srt.talker:main',
             'listener = srt.listener:main', #後で使うので書いておいてコメントアウト(解除済み)
         ],
     },
