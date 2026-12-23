@@ -10,7 +10,7 @@
   <exec_depend>rclpy</exec_depend>
   <exec_depend>std_msgs</exec_depend>
   <exec_depend>launch_ros</exec_depend>
-  <exec_depend>person_msgs</exec_depend>
+  <exec_depend>srt_msgs</exec_depend>
 
 
   <test_depend>ament_copyright</test_depend>
