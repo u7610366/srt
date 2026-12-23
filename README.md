@@ -14,7 +14,7 @@ $ mkdir -p ~/ros2_ws/src
 
 ```bash
 $ cd ~/ros2_ws/src
-$ git clone https://github.com/u7610366/mypkg
+$ git clone https://github.com/u7610366/srt
 $ cd ~/ros2_ws
 $ colcon build
 $ source install/setup.bash
