@@ -1,5 +1,5 @@
 # しりとりノード
-![test](https://github.com/u7610366/mypkg/actions/workflows/test.yml/badge.svg)
+![test](https://github.com/u7610366/srt/actions/workflows/test.yml/badge.svg)
 
 ## インストール方法
 
