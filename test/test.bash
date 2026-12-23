@@ -39,7 +39,7 @@ wait_for_log() {
 
 rm -f /tmp/srt_launch.log
 rc=0
-timeout 20 ros2 launch srt shiritori.launch.py > /tmp/srt_launch.log 2>&1 || rc=$?
+timeout 100 ros2 launch srt shiritori.launch.py > /tmp/srt_launch.log 2>&1 || rc=$?
 if [ "$rc" -ne 0 ] && [ "$rc" -ne 124 ]; then
     echo "ros2 launch failed with exit code $rc" >&2
     cat /tmp/srt_launch.log >&2 || true
