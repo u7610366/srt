@@ -19,7 +19,6 @@ def generate_launch_description():
             }
         ],
     )
-
     player_b = launch_ros.actions.Node(
         package='srt',
         executable='player',
