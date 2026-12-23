@@ -5,7 +5,7 @@
 
 事前にROS 2 Jazzy Jaliscoをインストールしておきます。
 
-もしros2_ws内部にsrcディレクトリが無い場合、以下の手順で策してください。
+もしros2_ws内部にsrcディレクトリが無い場合、以下の手順で作成してください。
 ```bash
 $ mkdir -p ~/ros2_ws/src
 ```
