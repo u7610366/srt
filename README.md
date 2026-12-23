@@ -24,6 +24,34 @@ $ source install/setup.bash
 
 ## 使用方法
 
+### 2ノードでの自動対戦
+
+```bash
+$ ros2 launch srt shiritori.launch.py
+```
+
+`player_a` と `player_b` が `/shiritori/word` を介して自動でしりとりを行います。
+
+### 1ノードでの応答確認
+
+1つ目の端末で `player` を起動します（引数なしで起動できます）。
+
+```bash
+$ ros2 run srt player
+```
+
+2つ目の端末から単語を送ると、次の単語を `/shiritori/word` に返します。
+
+```bash
+$ ros2 topic pub --once /shiritori/word std_msgs/msg/String "{data: 'ルビー'}"
+```
+
+状態をリセットする場合は `__reset__` を送ります。
+
+```bash
+$ ros2 topic pub --once /shiritori/word std_msgs/msg/String "{data: '__reset__'}"
+```
+
 ## 必要なソフトウェア
 - Python
   - テスト済みバージョン: 3.12
