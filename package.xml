@@ -8,7 +8,7 @@
   <license>BSD-3-Clause</license>
 
   <exec_depend>rclpy</exec_depend>
-  <exec_depend>std_msgs</exec_depend>    <!-- 追加:package.xmlは何が必要かを記載する場所 -->
+  <exec_depend>std_msgs</exec_depend>
   <exec_depend>launch_ros</exec_depend>    <!-- 追加 -->
   <exec_depend>person_msgs</exec_depend>    <!-- 追加: 作った型のパッケージ -->
 
