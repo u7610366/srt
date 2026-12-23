@@ -31,7 +31,7 @@ setup(
     entry_points={
         'console_scripts': [
             'talker = srt.talker:main',      #talker.pyのmain関数をtalkerという名前で
-            'listener = mypkg.listener:main', #後で使うので書いておいてコメントアウト(解除済み)
+            'listener = srt.listener:main', #後で使うので書いておいてコメントアウト(解除済み)
         ],
     },
 )
