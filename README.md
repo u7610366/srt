@@ -54,7 +54,7 @@ $ ros2 topic pub --once /shiritori/word std_msgs/msg/String "{data: '__reset__'}
 
 ## ノード仕様
 
-### ノード: `player`
+### ノード: `player`について
 
 * Publish:
   * `/shiritori/word` (`std_msgs/msg/String`): 発言する単語（`sender:カタカナ読み:表記` 形式）
