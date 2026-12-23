@@ -46,7 +46,7 @@ if [ "$rc" -ne 0 ] && [ "$rc" -ne 124 ]; then
     exit "$rc"
 fi
 cat /tmp/srt_launch.log
-grep -q 'SAY player_a:' /tmp/srt_launch.log
+grep -q 'SAY player_aho:' /tmp/srt_launch.log
 grep -q 'SAY player_b:' /tmp/srt_launch.log
 
 rm -f /tmp/srt_single.log
