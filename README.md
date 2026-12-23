@@ -37,4 +37,11 @@ $ source install/setup.bash
 
 ## クレジット及び謝辞
 
-- このパッケージの構成は、千葉工業大学ロボットシステム学の [講義資料](https://github.com/tarolab-cit/lectures/tree/main/robosys2026/)（上田隆一氏）をもとに作成しました。
+このパッケージの構成は、千葉工業大学ロボットシステム学の [講義資料](https://github.com/tarolab-cit/lectures/tree/main/robosys2026/)（上田隆一氏）をもとに作成しました。
+
+このパッケージの `script.csv` は、[WorksApplications/SudachiDict](https://github.com/WorksApplications/SudachiDict)（Apache License 2.0）の辞書ソース（例: `small_lex.csv`）をもとに、しりとり用の語彙を抽出・整形して作成しました。
+
+- 元データ: SudachiDict（Works Applications Co., Ltd. / Apache License 2.0）
+  - 含まれるデータ: UniDic (国立国語研究所) および NEologd の一部
+- 改変内容: 名詞と読みの抽出、不要な列の削除・整形を行い、`script.csv` として保存。
+- ライセンス条文: リポジトリ内の `LICENSES/Apache-2.0.txt`および元リポジトリの [LEGAL](https://github.com/WorksApplications/SudachiDict/blob/develop/LEGAL) を参照してください。
