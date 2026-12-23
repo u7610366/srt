@@ -7,6 +7,6 @@ cd $dir/ros2_ws
 source /opt/ros/jazzy/setup.bash
 colcon build
 source install/setup.bash
-timeout 10 ros2 launch srt talk_listen.launch.py > /tmp/srt.log
+timeout 10 ros2 launch srt shiritori.launch.py > /tmp/srt.log
 cat /tmp/srt.log
 cat /tmp/srt.log | grep 'Listen: 10'
