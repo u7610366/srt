@@ -10,6 +10,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          path: ros2_ws/src/srt  #ワークスペースの形でリポジトリを配置
+          path: ros2_ws/src/srt
       - name: build and test
         run: bash -xv ./ros2_ws/src/srt/test/test.bash $GITHUB_WORKSPACE
