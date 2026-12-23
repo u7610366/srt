@@ -4,15 +4,3 @@
 import launch
 import launch_ros.actions
 
-
-#def generate_launch_description():
-#    talker = launch_ros.actions.Node(
-#        package='srt',
-#        executable='player',
-#        )
-#    listener = launch_ros.actions.Node(
-#        package='srt',
-#        executable='listener',
-#        output='screen'       #ログを端末に出すための設定
-#        )
-#    return launch.LaunchDescription([talker, listener])
