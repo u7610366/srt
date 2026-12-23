@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: BSD-3-Clause
 
 dir=~
-[ "$1" != "" ] && dir="$1"   #引数があったらそこをros2_wsのある場所にする
+[ "$1" != "" ] && dir="$1"
 cd $dir/ros2_ws
 source /opt/ros/jazzy/setup.bash
 colcon build
