@@ -3,7 +3,7 @@
 <package format="3">
   <name>srt</name>
   <version>0.0.0</version>
-  <description>Package for str</description>
+  <description>ROS 2 package for playing shiritori via topics</description>
   <maintainer email="u7610366@gmail.com">Kazuki Nakatomi</maintainer>
   <license>BSD-3-Clause</license>
 
