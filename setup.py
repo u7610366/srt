@@ -29,8 +29,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
-            'talker = srt.talker:main',
-            'listener = srt.listener:main',
+            'player = srt.player:main',
         ],
     },
 )
