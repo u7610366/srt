@@ -8,7 +8,7 @@ import launch_ros.actions
 def generate_launch_description():
     talker = launch_ros.actions.Node(
         package='srt',
-        executable='talker',  #実行するファイルの指定
+        executable='talker',
         )
     listener = launch_ros.actions.Node(
         package='srt',
