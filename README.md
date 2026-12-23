@@ -10,7 +10,7 @@
 $ mkdir -p ~/ros2_ws/src
 ```
 
-以下の手順で、ノードをsrc内部にクローンし、colconbuildを実行してください。
+以下の手順で、パッケージをsrc内部にクローンし、colconbuildを実行してください。
 
 ```bash
 $ cd ~/ros2_ws/src
