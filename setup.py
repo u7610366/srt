@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2026 Kazuki Nakatomi
 # SPDX-License-Identifier: BSD-3-Clause
 import os
-from glob import glob      #追加。グロブ（ワイルドカード）を扱う関数
+from glob import glob
 from setuptools import find_packages, setup
 
 package_name = 'srt'
