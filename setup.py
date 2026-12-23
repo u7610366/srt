@@ -5,7 +5,7 @@ import os                  #追加。OSの機能のパッケージ
 from glob import glob      #追加。グロブ（ワイルドカード）を扱う関数
 from setuptools import find_packages, setup
 
-package_name = 'mypkg'
+package_name = 'srt'
 
 setup(
     name=package_name,
