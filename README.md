@@ -45,4 +45,4 @@ $ source install/setup.bash
 - 元データ: SudachiDict（Works Applications Co., Ltd. / Apache License 2.0）
   - 含まれるデータ: UniDic (国立国語研究所) および NEologd の一部
 - 改変内容: 名詞と読みの抽出、不要な列の削除・整形を行い、`script.csv` として保存。
-- ライセンス条文: リポジトリ内の `LICENSES/Apache-2.0.txt`および元リポジトリの [LEGAL](https://github.com/WorksApplications/SudachiDict/blob/develop/LEGAL) を参照してください。
+- ライセンス条文: リポジトリ内の `LICENSES/Apache-2.0.txt` および元リポジトリの [LEGAL](https://github.com/WorksApplications/SudachiDict/blob/develop/LEGAL) を参照してください。
