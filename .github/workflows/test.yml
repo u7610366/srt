@@ -6,7 +6,7 @@ on: push
 jobs:
   test:
     runs-on: ubuntu-24.04
-    container: ros:jazzy           #ROS 2 Jazzyの公式コンテナを使う
+    container: ros:jazzy
     steps:
       - uses: actions/checkout@v4
         with:
