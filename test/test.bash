@@ -1,7 +1,6 @@
 #!/bin/bash
 # SPDX-FileCopyrightText: 2026 Kazuki Nakatomi
 # SPDX-License-Identifier: BSD-3-Clause
-
 dir=~
 [ "$1" != "" ] && dir="$1"
 cd $dir/ros2_ws
@@ -9,5 +8,5 @@ source /opt/ros/jazzy/setup.bash
 colcon build
 source install/setup.bash
 timeout 10 ros2 launch srt talk_listen.launch.py > /tmp/srt.log
-cat /tmp/srt.log           #ログを表示（失敗時の原因調査用）
+cat /tmp/srt.log
 cat /tmp/srt.log | grep 'Listen: 10'
