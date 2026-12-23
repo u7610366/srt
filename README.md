@@ -1,6 +1,8 @@
 # しりとりノード
 ![test](https://github.com/u7610366/srt/actions/workflows/test.yml/badge.svg)
 
+ROS 2 のトピック通信でしりとりを行うパッケージです。同じ実行ファイル `player` を2つ起動した自動対戦や、1ノードへの応答確認に対応しています。
+
 ## インストール方法
 
 事前にROS 2 Jazzy Jaliscoをインストールしておきます。
