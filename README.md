@@ -33,6 +33,7 @@ $ source install/setup.bash
 
 ## ライセンス
 - このソフトウェアパッケージは、3条項BSDライセンスの下、再頒布および使用が許可されます。
+- 一部に `Apache-2.0` ライセンスの要素を含みます。全文および通知は `LICENSES/Apache-2.0.txt` および `LICENSES/NOTICE.txt` を参照してください。
   - © 2026 Kazuki Nakatomi
 
 ## クレジット及び謝辞
